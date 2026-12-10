@@ -3,9 +3,11 @@
  "kanaal": "pinterest",
  "formaat": "pin",
  "soort": "Aanbod",
- "layout": "type",
+ "layout": "hero",
  "tone": "brown",
- "photos": [],
+ "photos": [
+  "job-search-kit-1-cover.jpg"
+ ],
  "sofia_vorm": null,
  "stem": "geen",
  "publiceren_op": "2027-01-13T20:30:00+01:00",

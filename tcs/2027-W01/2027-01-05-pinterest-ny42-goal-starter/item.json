@@ -3,9 +3,11 @@
  "kanaal": "pinterest",
  "formaat": "pin",
  "soort": "Leren",
- "layout": "type",
+ "layout": "showcase",
  "tone": "cream",
- "photos": [],
+ "photos": [
+  "free-goal-starter.jpg"
+ ],
  "sofia_vorm": null,
  "stem": "geen",
  "publiceren_op": "2027-01-05T21:15:00+01:00",

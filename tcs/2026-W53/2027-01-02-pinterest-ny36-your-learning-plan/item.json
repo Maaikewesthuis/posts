@@ -3,9 +3,11 @@
  "kanaal": "pinterest",
  "formaat": "pin",
  "soort": "Aanbod",
- "layout": "type",
+ "layout": "hero",
  "tone": "cream",
- "photos": [],
+ "photos": [
+  "learning-plan-1-cover.jpg"
+ ],
  "sofia_vorm": null,
  "stem": "geen",
  "publiceren_op": "2027-01-02T21:15:00+01:00",

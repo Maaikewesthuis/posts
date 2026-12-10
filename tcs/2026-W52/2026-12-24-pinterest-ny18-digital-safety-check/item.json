@@ -3,9 +3,11 @@
  "kanaal": "pinterest",
  "formaat": "pin",
  "soort": "Leren",
- "layout": "type",
+ "layout": "showcase",
  "tone": "brown",
- "photos": [],
+ "photos": [
+  "free-digital-safety-check.jpg"
+ ],
  "sofia_vorm": null,
  "stem": "geen",
  "publiceren_op": "2026-12-24T21:15:00+01:00",

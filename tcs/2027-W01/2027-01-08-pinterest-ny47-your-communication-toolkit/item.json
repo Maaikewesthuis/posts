@@ -3,9 +3,11 @@
  "kanaal": "pinterest",
  "formaat": "pin",
  "soort": "Aanbod",
- "layout": "type",
+ "layout": "hero",
  "tone": "brown",
- "photos": [],
+ "photos": [
+  "communication-toolkit-1-cover.jpg"
+ ],
  "sofia_vorm": null,
  "stem": "geen",
  "publiceren_op": "2027-01-08T20:30:00+01:00",

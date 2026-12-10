@@ -3,9 +3,11 @@
  "kanaal": "pinterest",
  "formaat": "pin",
  "soort": "Aanbod",
- "layout": "type",
+ "layout": "hero",
  "tone": "brown",
- "photos": [],
+ "photos": [
+  "marketing-map-1-cover.jpg"
+ ],
  "sofia_vorm": null,
  "stem": "geen",
  "publiceren_op": "2027-01-08T21:15:00+01:00",

@@ -3,9 +3,11 @@
  "kanaal": "pinterest",
  "formaat": "pin",
  "soort": "Leren",
- "layout": "list",
+ "layout": "steps",
  "tone": "cream",
- "photos": [],
+ "photos": [
+  "free-focus-audit.jpg"
+ ],
  "sofia_vorm": null,
  "stem": "geen",
  "publiceren_op": "2027-01-01T21:15:00+01:00",

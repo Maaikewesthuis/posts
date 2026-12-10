@@ -3,9 +3,11 @@
  "kanaal": "pinterest",
  "formaat": "pin",
  "soort": "Leren",
- "layout": "list",
+ "layout": "steps",
  "tone": "cream",
- "photos": [],
+ "photos": [
+  "free-skills-snapshot.jpg"
+ ],
  "sofia_vorm": null,
  "stem": "geen",
  "publiceren_op": "2026-12-26T21:15:00+01:00",

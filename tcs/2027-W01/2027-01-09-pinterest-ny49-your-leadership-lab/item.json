@@ -3,9 +3,11 @@
  "kanaal": "pinterest",
  "formaat": "pin",
  "soort": "Aanbod",
- "layout": "type",
+ "layout": "hero",
  "tone": "cream",
- "photos": [],
+ "photos": [
+  "leadership-lab-1-cover.jpg"
+ ],
  "sofia_vorm": null,
  "stem": "geen",
  "publiceren_op": "2027-01-09T20:30:00+01:00",

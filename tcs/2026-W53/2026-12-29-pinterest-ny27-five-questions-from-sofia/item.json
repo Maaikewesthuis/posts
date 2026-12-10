@@ -3,9 +3,11 @@
  "kanaal": "pinterest",
  "formaat": "pin",
  "soort": "Leren",
- "layout": "list",
+ "layout": "steps",
  "tone": "cream",
- "photos": [],
+ "photos": [
+  "free-five-questions-from-sofia.jpg"
+ ],
  "sofia_vorm": null,
  "stem": "geen",
  "publiceren_op": "2026-12-29T20:30:00+01:00",

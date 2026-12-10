@@ -3,9 +3,11 @@
  "kanaal": "pinterest",
  "formaat": "pin",
  "soort": "Leren",
- "layout": "type",
+ "layout": "showcase",
  "tone": "brown",
- "photos": [],
+ "photos": [
+  "free-five-inner-truths.jpg"
+ ],
  "sofia_vorm": null,
  "stem": "geen",
  "publiceren_op": "2027-01-06T21:15:00+01:00",

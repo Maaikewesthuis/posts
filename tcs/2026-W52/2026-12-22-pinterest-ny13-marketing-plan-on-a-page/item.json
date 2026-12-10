@@ -3,9 +3,11 @@
  "kanaal": "pinterest",
  "formaat": "pin",
  "soort": "Leren",
- "layout": "type",
+ "layout": "showcase",
  "tone": "sand",
- "photos": [],
+ "photos": [
+  "free-marketing-plan-on-a-page.jpg"
+ ],
  "sofia_vorm": null,
  "stem": "geen",
  "publiceren_op": "2026-12-22T20:30:00+01:00",
