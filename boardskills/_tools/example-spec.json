@@ -1,0 +1,26 @@
+{
+  "posts": [
+    {
+      "name": "example-skills-popup",
+      "pillar": "Skills",
+      "slides": [
+        {"type": "cover", "photo": "sport-surf.jpg", "title": "Your pop-up in 5 steps", "sub": "The move that decides your first green wave. Practise it on the floor before you need it in the water."},
+        {"type": "step", "num": "1", "title": "Hands under your ribs", "body": "Flat palms next to your chest, not by your shoulders. That is where your power comes from.", "diagram": "hands"},
+        {"type": "photo", "photo": "home-hero.jpg", "big": "Chest up, eyes on the horizon", "small": "Step 2. Push up and look ahead, not at the board. Your body follows your eyes."},
+        {"type": "step", "num": "3", "title": "One move, front foot in", "body": "Swing your front foot between your hands in one go. No stop on your knees.", "diagram": "front-foot", "tip": "Most beginners kneel first. It feels safer and costs you the wave."},
+        {"type": "step", "num": "4–5", "title": "Low, wide, arms out", "body": "Back foot across the board, knees bent, weight over the middle. Then rise slowly.", "diagram": "stance"},
+        {"type": "end", "title": "Drill it 10 times a day", "text": "Ten floor pop-ups a day and your body knows the move before your next session.", "cta": "Save this for tonight"}
+      ]
+    },
+    {
+      "name": "example-drills-balance",
+      "pillar": "Drills",
+      "slides": [
+        {"type": "cover", "photo": "sport-surfskate.jpg", "title": "10 minutes, no water needed", "sub": "A balance routine for surfers between trips. Three times a week and you feel it on your next session."},
+        {"type": "table", "title": "The 10-minute routine", "bar": [3, 2, 3, 2], "rows": [["3 min", "Floor pop-ups: 3 sets of 5, slow and clean"], ["2 min", "Compress and extend, like a bottom turn"], ["3 min", "Single-leg balance, 30 sec per leg, eyes closed"], ["2 min", "Hip openers for a lower stance"]], "tip": "On a surfskate? Swap the squats for 2 minutes of pumping."},
+        {"type": "photo", "photo": "skills-head.jpg", "big": "Your legs learn while you rest", "small": "Balance and timing build up between sessions. Ten focused minutes beat one long Sunday."},
+        {"type": "end", "title": "Save this for tonight", "text": "A new drill for surf, skate or snow every week, each one doable at home or in the park.", "cta": "Follow @getboardskills"}
+      ]
+    }
+  ]
+}
