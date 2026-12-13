@@ -5,7 +5,9 @@
  "soort": "Herkenning",
  "layout": "story-poll",
  "tone": "sand",
- "photos": [],
+ "photos": [
+  "mood-windowsill-planner-1.jpg"
+ ],
  "sofia_vorm": 5,
  "stem": "geen",
  "publiceren_op": "2026-12-17T12:30:00+01:00",

@@ -5,7 +5,9 @@
  "soort": "Gesprek",
  "layout": "story-question",
  "tone": "cognac",
- "photos": [],
+ "photos": [
+  "mood-window-tea-1.jpg"
+ ],
  "sofia_vorm": 5,
  "stem": "geen",
  "publiceren_op": "2026-12-16T12:30:00+01:00",
