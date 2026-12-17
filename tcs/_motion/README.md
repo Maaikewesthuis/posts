@@ -32,6 +32,9 @@ Nodig: node + playwright, ffmpeg, en `pip install --break-system-packages kokoro
 - Alleen winkelkleuren: cream, sand, cognac, brown. Inkt alleen voor tekst. Geen blauw, groen of zwarte vlakken.
 - `werkboek` en andere beelden van betaalde werkboeken alleen als het betaalde product ook zo wordt genoemd.
 - Nieuwe filmpjes gaan eerst ter goedkeuring naar de eigenaar, daarna pas in de wachtrij.
+- Onderschrift: de link in de bio is vast (thecareer.store/collections/free-tools) en wisselt nooit per post. Noem daarom altijd de
+  tool bij naam en thecareer.store, en schrijf hooguit "All our free tools are behind the link in our bio". Nooit doen alsof de bio
+  naar één specifieke tool linkt.
 - Geen AI-tekst in beeld; het AI-label wordt per platform gezet.
 
 Three.js (MIT) staat lokaal, zie THREE-LICENSE. Muziek en geluid worden door `make.py` zelf gemaakt en zijn rechtenvrij.
