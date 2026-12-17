@@ -1,0 +1,4 @@
+{"style":"lijstje","music":{"bpm":104,"mood":"bright","style":"play"},"label":"POV: it’s 26 December","title":"To do, before|*the new year*",
+"items":[{"text":"finish the leftovers","mark":"tick"},{"text":"do absolutely nothing","mark":"tick"},{"text":"not open my work email","mark":"cross"},{"text":"rethink my entire career","mark":"triple"}],
+"scenes":[{"id":"hook","min":1.7},{"id":"i1","min":1.75},{"id":"i2","min":1.75},{"id":"i3","min":2.0},{"id":"i4","min":3.3},{"id":"end","min":4.6}],
+"end":{"tone":"cognac","label":"Crossroads Check · free","title":"Reshape, move|*or switch?*","size":118,"sub":"Find out which one fits, before you hand in anything.","cta":"thecareer.store","next":"Next step: Your Career Compass, the paid workbook"}}

@@ -1,0 +1,7 @@
+{"style":"kubus","speed":0.95,"music":{"bpm":90,"mood":"warm","style":"pluck"},
+"titles":{"hook":"Your calendar|knows your values.|*Do you?*","tick":"Tick ten|*that feel like you.*","keep":"Keep the five|*you can’t drop.*","rate":"How much room|*do they get now?*"},
+"words":["Adventure","Courage","Creativity","Community","Family","Curiosity","Fairness","Freedom","Friendship","Growth","Fun","Health","Honesty","Calm","Kindness","Learning","Purpose","Trust"],
+"ten":["Growth","Family","Curiosity","Honesty","Fun","Creativity","Calm","Freedom","Trust","Learning"],"five":["Family","Honesty","Growth","Creativity","Calm"],"score":[4,4,3,2,1],
+"ask":{"title":"Which one needs|*more room?*","word":"Calm","from":1,"to":4},"living":{"sofia":{"photo":"web-sofia-teaser-1.jpg","x":0.52,"y":0}},
+"scenes":[{"id":"hook","say":"Your calendar knows your values. Do you?","min":2.67},{"id":"explode","min":1.5},{"id":"tick","say":"Tick ten that feel like you.","min":2.6},{"id":"keep","say":"Keep the five you can't drop.","min":2.3},{"id":"rate","say":"Now be honest. How much room do they get?","min":3.2},{"id":"sofia","say":"Which one needs more room?","lead":0.7,"tail":0.7,"min":3.2},{"id":"end","say":"Find your five. Then tell me your number one.","lead":0.9,"min":5.6}],
+"end":{"label":"Values Snapshot · free","title":"Find your *five.*","sub":"","cta":"Comment your number one","next":"Free at thecareer.store"}}

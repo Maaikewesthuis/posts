@@ -1,0 +1,76 @@
+{
+ "style": "werkboek",
+ "speed": 0.94,
+ "music": {
+  "bpm": 80,
+  "mood": "warm",
+  "style": "pluck",
+  "key": 3
+ },
+ "title": "Stay, *or go?*",
+ "cover": "career-compass-1-cover.jpg",
+ "spread": "career-compass-2-spread.jpg",
+ "circles": [
+  [
+   1,
+   8
+  ],
+  [
+   2,
+   7
+  ],
+  [
+   3,
+   3
+  ],
+  [
+   4,
+   6
+  ],
+  [
+   5,
+   4
+  ]
+ ],
+ "noteRow": 3,
+ "note": "there it is",
+ "pill": "Your Career Compass · paid workbook",
+ "scenes": [
+  {
+   "id": "hook",
+   "say": "Stay, or go?",
+   "min": 2.4
+  },
+  {
+   "id": "open",
+   "say": "Before you decide, look at where you stand.",
+   "min": 3.0
+  },
+  {
+   "id": "scan",
+   "say": "Your work. The people. Growth, pay, freedom. One by one.",
+   "tail": 1.2,
+   "min": 4.8
+  },
+  {
+   "id": "back",
+   "say": "Sometimes it's the whole job. Sometimes it's two things you can fix.",
+   "lead": 0.3,
+   "tail": 0.6
+  },
+  {
+   "id": "end",
+   "min": 5.0
+  }
+ ],
+ "end": {
+  "tone": "sand",
+  "label": "Paid workbook",
+  "title": "Your Career|*Compass*",
+  "sub": "Find your direction at work, and tell your story with confidence.",
+  "cta": "thecareer.store",
+  "next": "Or start free with the Crossroads Check"
+ },
+ "title2": "Before you decide,|*look closer.*",
+ "title3": "The whole job,|*or two things?*"
+}

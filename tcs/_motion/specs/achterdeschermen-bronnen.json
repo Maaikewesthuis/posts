@@ -1,0 +1,4 @@
+{"style":"bronnen","music":{"bpm":100,"mood":"warm","style":"beat"},"title":"Before|a workbook|gets a cover,|*it gets|a source.*",
+"names":[{"name":"Hayes","topic":"on values","tone":"brown"},{"name":"Gollwitzer","topic":"on if-then plans","tone":"cream"},{"name":"Neff","topic":"on self-compassion","tone":"cognac"},{"name":"Seligman","topic":"on three good things","tone":"sand"},{"name":"King","topic":"on your best possible self","tone":"brown"}],"punch":"No hype.|*Just|homework.*",
+"scenes":[{"id":"hook","min":2.4},{"id":"b1","min":1.2},{"id":"b2","min":1.2},{"id":"b3","min":1.2},{"id":"b4","min":1.2},{"id":"b5","min":1.2},{"id":"punch","min":2.4},{"id":"end","min":4.8}],
+"end":{"tone":"brown","label":"The Career Store","title":"Tools with|*a backbone.*","sub":"Every exercise names the research behind it.","cta":"See the free tools","next":"thecareer.store"}}

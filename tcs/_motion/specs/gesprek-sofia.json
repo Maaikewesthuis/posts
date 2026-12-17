@@ -1,0 +1,59 @@
+{
+ "style": "sofia",
+ "speed": 0.9,
+ "music": {
+  "bpm": 72,
+  "mood": "reflective",
+  "style": "calm",
+  "key": 2
+ },
+ "living": {
+  "sofia": {
+   "photo": "sofia-closeup-smile-1.jpg",
+   "frames": 220,
+   "x": 0.42,
+   "y": 0
+  }
+ },
+ "scenes": [
+  {
+   "id": "q1",
+   "say": "Small question.",
+   "size": 128,
+   "min": 1.6
+  },
+  {
+   "id": "q2",
+   "say": "What would you do more of, if nobody was keeping score?",
+   "em": [
+    9,
+    10
+   ],
+   "lead": 0.1,
+   "tail": 0.9
+  },
+  {
+   "id": "q3",
+   "say": "Tell me in one word.",
+   "em": [
+    3,
+    4
+   ],
+   "size": 118,
+   "tail": 0.8
+  },
+  {
+   "id": "end",
+   "min": 4.6
+  }
+ ],
+ "end": {
+  "tone": "cognac",
+  "label": "Your turn",
+  "title": "One word.|*Yours?*",
+  "size": 150,
+  "sub": "There are no wrong answers.",
+  "cta": "Write it in the comments",
+  "next": ""
+ }
+}

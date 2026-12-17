@@ -1,0 +1,50 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:PF;src:url(/_assets/fonts/PlayfairDisplay-Regular.ttf)}
+@font-face{font-family:PF;font-style:italic;src:url(/_assets/fonts/PlayfairDisplay-Italic.ttf)}
+@font-face{font-family:Jost;font-weight:400;src:url(/_assets/fonts/Jost-Regular.ttf)}
+@font-face{font-family:Jost;font-weight:500;src:url(/_assets/fonts/Jost-Medium.ttf)}
+@font-face{font-family:Hand;src:url(/_motion/fonts/caveat-latin-500-normal.woff2)}
+*{margin:0;box-sizing:border-box}
+:root{--cream:#F6F0E7;--sand:#E6DCCD;--paper:#FBF8F3;--ink:#11151C;--cognac:#A27350;--brown:#855832;--line:#D6C8B6;--muted:#786858;--gold:#F6D6AC}
+body{width:1080px;height:1920px;overflow:hidden;background:var(--cream);color:var(--ink);font-family:Jost}
+#stage,#stage>*,.abs{position:absolute}#stage{inset:0}
+.leaf{inset:0;background:linear-gradient(rgba(246,240,231,.42),rgba(246,240,231,.42)),url(/_assets/photos/tcs-leaf-wide.jpg) 30% 50%/cover}
+.h{left:60px;width:960px;text-align:center;font:400 112px/1.1 PF;letter-spacing:-.01em}
+.h .ln{display:block;overflow:hidden;padding:.06em .1em .22em;margin:0 -.1em -.22em}.h .ln>span{display:inline-block}
+.lab{font:500 30px/1 Jost;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.logo svg{display:block}.bal{text-wrap:balance}
+#end{inset:0;text-align:center;z-index:50}
+</style><script type="importmap">{"imports":{"three":"/_motion/three.module.min.js"}}</script></head><body><div id="stage"></div>
+<script type="module">
+const S=await (await fetch('/build/spec.json')).json();
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)), p=(t,a,d)=>cl((t-a)/d);
+const io=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2, out=x=>1-Math.pow(1-x,4), back=x=>1+2.4*Math.pow(x-1,3)+1.4*Math.pow(x-1,2);
+const mix=(a,b,k)=>a+(b-a)*k, rnd=i=>{const v=Math.sin(i*127.1+311.7)*43758.5453;return v-Math.floor(v)};
+const stage=document.getElementById('stage');
+const el=(html='',css='',cls='',par=stage)=>{const d=document.createElement('div');d.innerHTML=html;d.style.cssText=css;d.className=cls;par.appendChild(d);return d};
+const it=s=>(s||'').replace(/\*([^*]+)\*/g,'<i>$1</i>');
+const title=(txt,css='',par=stage)=>{let on=false;return el(txt.split('|').map(l=>{if(on)l='*'+l;const n=(l.match(/\*/g)||[]).length;on=n%2==1;return`<span class="ln"><span>${it(on?l+'*':l)}</span></span>`}).join(''),css,'h',par)};
+const show=(e,on)=>{e.style.visibility=on?'visible':'hidden'};
+// masked line reveal: in at a, out at z
+function lines(e,t,a,z=1e9){show(e,t>a-.01&&t<z+.5);e.querySelectorAll('.ln>span').forEach((s,j)=>{const i=a<0?1:out(p(t,a+j*.1,.5)),o=io(p(t,z+j*.05,.32));s.style.transform=`translateY(${(1-i)*125-o*130}%)`})}
+// LOGO RULE (Maaike, 17 Dec 2026): small = cube + name, 118 px; on the end card large, with the tagline set big enough to read on a phone
+const raw=(await (await fetch('/_assets/logo-stacked.svg')).text()).replace(/viewBox="[^"]+"/,'viewBox="0 0 1565.5 2775"').replace(/<svg /,'<svg style="overflow:hidden" ');
+const logo=(w,css='')=>{const d=el(raw,css+`;width:${w}px`,'logo');d.querySelector('svg').style.width=w+'px';return d};
+const corner=(c='var(--ink)')=>logo(118,`left:481px;top:54px;color:${c};z-index:40`);
+const T={cream:['var(--cream)','var(--ink)','var(--muted)','var(--cognac)'],sand:['var(--sand)','var(--ink)','var(--muted)','var(--brown)'],brown:['var(--brown)','var(--cream)','#E8D6BE','var(--gold)'],cognac:['var(--cognac)','var(--cream)','#F8E8D2','#FFE3BD']};
+function endCard(e,opt={}){const [bg,fg,mu,ac]=T[e.tone||'brown'];const box=el('',`background:${bg};color:${fg}`,'','' ||stage);box.id='end';const y0=opt.y||330;
+ const lb=el(e.label||'',`left:0;width:1080px;top:${y0}px;color:${mu}`,'lab abs',box);const ti=title(e.title,`position:absolute;top:${y0+58}px;font-size:${e.size||124}px`,box);ti.querySelectorAll('i').forEach(i=>i.style.color=ac);
+ const n=e.title.split('|').length;let y=y0+58+n*(e.size||124)*1.1+40;const sub=el(it(e.sub||''),`left:110px;width:860px;top:${y}px;font:400 46px/1.35 Jost`,'abs bal',box);
+ const cta=el(`<span style="display:inline-block;background:${e.tone=='cream'||e.tone=='sand'?'var(--cognac)':'transparent'};color:var(--cream);border:2px solid ${e.tone=='cream'||e.tone=='sand'?'var(--cognac)':'var(--cream)'};padding:26px 46px;font:500 42px/1 Jost;letter-spacing:.03em">${e.cta}</span>${e.next?`<div style="font:400 35px/1.3 Jost;margin-top:24px;color:${mu}">${e.next}</div>`:''}`,`left:0;width:1080px;top:${opt.ctaY||950}px`,'abs',box);
+ const lk=logo(opt.lw||196,`left:${540-(opt.lw||196)/2}px;top:${opt.ly||1170}px;color:${fg}`);box.appendChild(lk);lk.classList.add('abs');
+ const tg=el('Empowering you',`left:0;width:1080px;top:${(opt.ly||1170)+(opt.lw||196)*1.773+20}px;font:500 38px/1 Jost;letter-spacing:.3em;text-indent:.3em;text-transform:uppercase;color:${fg}`,'abs',box);
+ return{box,seek(t,a,wipe=true){show(box,t>a);if(t<=a){ti.style.visibility='hidden';return}const k=io(p(t,a,.5));box.style.clipPath=wipe?`inset(${(1-k)*100}% 0 0 0)`:'none';lb.style.opacity=p(t,a+.4,.3);lines(ti,t,a+.45);sub.style.opacity=p(t,a+.95,.4);
+  const q=out(p(t,a+1.25,.5));cta.style.opacity=cl(q*1.3);cta.style.transform=`translateY(${(1-q)*50}px)`;const r=out(p(t,a+(opt.ld??1.55),.6));lk.style.opacity=cl(r*1.3);lk.style.transform=`translateY(${(1-r)*40}px)`;tg.style.opacity=p(t,a+(opt.ld??1.55)+.35,.5)}}}
+// living photo frames, made by make.py
+function living(key,css=''){const d=el('<img style="width:1080px;height:1920px;display:block">','inset:0;'+css);const im=d.querySelector('img');let cur;return{d,im,async seek(k){const n=String(Math.round(cl(k)*(S.living[key]-1))).padStart(3,'0');if(n!=cur){cur=n;im.src=`/build/living/${key}/${n}.jpg`;await im.decode()}}}}
+const sc=Object.fromEntries(S.scenes.map(s=>[s.id,s])); const sfx=[];
+const ctx={S,sc,sfx,cl,p,io,out,back,mix,rnd,stage,el,it,title,show,lines,logo,corner,endCard,living,T,hit:(t,k,g=1,x)=>sfx.push([t,k,g,x])};
+await Promise.all(['400 40px PF','italic 400 40px PF','400 40px Jost','500 40px Jost','40px Hand'].map(f=>document.fonts.load(f)));
+const film=await (await import(`/_motion/styles/${S.style}.js`)).default(ctx);
+window.seek=film.seek;window.sfx=sfx;window.dur=S.dur;window.ready=true;
+</script></body></html>

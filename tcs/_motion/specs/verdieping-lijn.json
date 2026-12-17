@@ -1,0 +1,5 @@
+{"style":"lijn","speed":0.94,"music":{"bpm":84,"mood":"warm","style":"pluck","key":-2},"title":"“We need to talk.”|*Now what?*","title2":"Four parts,|*one clear message.*",
+"nodes":[{"label":"Situation","text":"“In Monday’s meeting,"},{"label":"Behaviour","text":"you finished my sentences."},{"label":"Impact","text":"So I stopped sharing ideas."},{"label":"Your question","text":"*How did you see it?*”"}],
+"source":"Based on Situation–Behaviour–Impact, Center for Creative Leadership",
+"scenes":[{"id":"hook","say":"We need to talk. Now what?","tail":1.5,"min":4.0},{"id":"n1","say":"Start with the situation. In Monday's meeting,"},{"id":"n2","say":"then the behaviour. You finished my sentences."},{"id":"n3","say":"then the impact. So I stopped sharing ideas."},{"id":"n4","say":"And end with a question. How did you see it?","tail":1.0},{"id":"end","min":4.8}],
+"end":{"tone":"brown","label":"Feedback in One Page · free","title":"Say it once.|*Say it well.*","sub":"Plan one honest conversation in fifteen minutes.","cta":"thecareer.store","next":"Next step: Your Communication Toolkit, the paid workbook"}}

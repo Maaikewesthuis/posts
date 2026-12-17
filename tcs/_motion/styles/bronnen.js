@@ -1,0 +1,12 @@
+// ACHTER DE SCHERMEN – big type on the beat. spec: title, names:[{name,topic,tone}], punch
+export default c=>{const{S,sc,stage,el,title,lines,show,p,io,out,back,mix,cl,corner,endCard,T,hit}=c;
+ stage.style.background='var(--cognac)';const ti=title(S.title,'top:560px;color:var(--cream);font-size:116px;text-align:left;left:90px;width:940px');ti.querySelectorAll('i').forEach(i=>i.style.color='#FFE3BD');
+ const cards=S.names.map((x,i)=>{const s=sc['b'+(i+1)],[bg,fg,mu,ac]=T[x.tone];hit(s.t,'kick',1);hit(s.t,'wood',1);const d=el('',`inset:0;background:${bg};overflow:hidden`);const m=document.createElement('canvas').getContext('2d');m.font='400 100px PF';const fs=Math.min(430,96000/m.measureText(x.name).width);
+  const rows=[-3,-2,-1,0,1,2,3].map(r=>el(r?Array(5).fill(x.name).join(' &nbsp;'):x.name,`position:absolute;white-space:nowrap;left:${r?-900:0}px;width:${r?'auto':'1080px'};text-align:center;top:${830+r*fs*1.0-fs*.62}px;font:${r?'italic ':''}400 ${fs}px/1.2 PF;${r?`color:transparent;-webkit-text-stroke:2px ${fg};opacity:.22`:`color:${fg}`}`,'',d));
+  const tp=el(`<span style="background:${fg=='var(--cream)'?'var(--cream)':'var(--brown)'};color:${fg=='var(--cream)'?'var(--brown)':'var(--cream)'};padding:24px 42px;font:500 48px/1 Jost;display:inline-block">${x.topic}</span>`,`position:absolute;left:0;width:1080px;text-align:center;top:${830+fs*.68}px`,'',d);return{s,d,rows,tp,i}});
+ const pu=el('','inset:0;background:var(--cream)'),pt=title(S.punch,'position:absolute;top:640px;font-size:150px',pu);hit(sc.punch.t,'kick',1);hit(sc.punch.t,'chord',.8);
+ const lo=corner('var(--cream)'),lo2=corner(),e=endCard(S.end);hit(sc.end.t,'whoosh',.8);hit(sc.end.t+.45,'chord');
+ return{seek(t){lines(ti,t,-1);for(const{s,d,rows,tp,i}of cards){const z=s.t+s.d;show(d,t>=s.t&&t<z+.35);const k=io(p(t,s.t-.0,.3));const dir=i%2?1:-1;d.style.clipPath=i%2?`inset(0 0 0 ${(1-k)*100}%)`:`inset(0 ${(1-k)*100}% 0 0)`;
+   rows.forEach((r,j)=>{const y=j-3;r.style.transform=y?`translateX(${(t-s.t)*150*(j%2?1:-1)}px)`:`scale(${mix(1.16,1,out(p(t,s.t,.6)))})`});const q=out(p(t,s.t+.22,.35));tp.style.opacity=q;tp.style.transform=`translateY(${(1-q)*40}px)`}
+  const a=sc.punch.t;show(pu,t>=a);pu.style.clipPath=`inset(${(1-io(p(t,a,.3)))*100}% 0 0 0)`;lines(pt,t,a+.1);if(t<a)pt.style.visibility='hidden';
+  const li=[...cards].reverse().find(x=>t>=x.s.t+.15);const light=t>=a+.2||(li&&['cream','sand'].includes(S.names[li.i].tone));show(lo,!light);show(lo2,!!light);e.seek(t,sc.end.t)}}}
