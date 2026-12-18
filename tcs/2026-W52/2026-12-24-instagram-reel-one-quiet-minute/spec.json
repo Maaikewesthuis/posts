@@ -1,0 +1,5 @@
+{"style":"adem","speed":0.82,"music":{"bpm":60,"mood":"reflective","style":"calm"},"title":"Rushing at six.|*Calmer* at 6:01.",
+"steps":[{"n":"5","text":"things you can see"},{"n":"4","text":"things you can feel"},{"n":"3","text":"things you can hear"},{"n":"2","text":"things you can smell"},{"n":"1","text":"thing you can taste"}],
+"living":{"a":{"photo":"mood-train-window-1.jpg","frames":150},"b":{"photo":"mood-bedside-coffee-1.jpg","frames":150,"dir":-1}},
+"scenes":[{"id":"hook","say":"Rushing at six? Give it one minute.","min":2.9},{"id":"s1","say":"Look around. Five things you can see.","lead":0.3,"min":3.4},{"id":"s2","say":"Four things you can feel.","lead":0.3,"min":2.9},{"id":"s3","say":"Three you can hear.","lead":0.3,"min":2.8},{"id":"s4","say":"Two you can smell.","lead":0.3,"min":2.6},{"id":"s5","say":"And one you can taste.","lead":0.3,"min":2.8},{"id":"end","min":4.8}],
+"end":{"tone":"sand","label":"Quick Calm · free","title":"One minute.|*Then the evening.*","sub":"A free one-page grounding exercise to print and keep close.","cta":"thecareer.store","next":"Save this for tonight"}}
