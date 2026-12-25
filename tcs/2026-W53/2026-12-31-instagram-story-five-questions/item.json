@@ -1,0 +1,28 @@
+{
+ "item_id": "2026-12-31 Instagram Stories: Five questions from Sofia, one per frame (reel delen)",
+ "kanaal": "instagram",
+ "formaat": "story",
+ "soort": "Gesprek",
+ "layout": "story-photo",
+ "tone": "sand",
+ "photos": [
+  "mood-front-door-1.jpg"
+ ],
+ "sofia_vorm": 4,
+ "stem": "geen",
+ "ai_label": false,
+ "publiceren_op": "2026-12-31T12:30:00+01:00",
+ "titel": "What comes so easily you forget it's a skill?",
+ "tekst": "Reply with one word. New reel tonight. All five questions are in the free Five Questions from Sofia at thecareer.store.",
+ "link": "https://thecareer.store/products/five-questions-from-sofia?utm_source=instagram&utm_medium=social&utm_campaign=whole-life-reset-2026-12&utm_content=2026-12-31-five-questions-story-a",
+ "media": [
+  {
+   "media_type": "IMAGE",
+   "image_url": "https://raw.githubusercontent.com/Maaikewesthuis/posts/main/tcs/2026-W53/2026-12-31-instagram-story-five-questions/story.jpg"
+  }
+ ],
+ "pinterest_bord": null,
+ "campagne": "whole-life-reset-2026-12",
+ "facebook": "ja",
+ "status": "concept"
+}

@@ -1,0 +1,10 @@
+{"style":"sofia","speed":0.88,"music":{"bpm":66,"mood":"reflective","style":"calm","key":1},
+"living":{"sofia":{"photo":"sofia-closeup-smile-1.jpg","frames":240,"x":0.5,"y":0}},
+"scenes":[
+{"id":"q1","say":"New year. Same life?","size":132,"min":2.8,"em":[2,3]},
+{"id":"q2","say":"Before you change anything, ask a few quiet questions.","em":[6,7,8],"lead":0.2,"tail":0.7},
+{"id":"q3","say":"What do you want more of, right now?","em":[4,5],"lead":0.2,"tail":0.9},
+{"id":"q4","say":"What would make next Monday feel better?","em":[5,6],"lead":0.2,"tail":0.9},
+{"id":"q5","say":"What does a good, ordinary day look like for you?","em":[4],"lead":0.2,"tail":1.0},
+{"id":"end","min":4.8}],
+"end":{"tone":"cognac","label":"Five Questions from Sofia · free","title":"One question.|*One day.*","size":140,"sub":"Five quiet questions to print and keep close.","cta":"thecareer.store","next":"Next step: Your North Star, the paid workbook"}}

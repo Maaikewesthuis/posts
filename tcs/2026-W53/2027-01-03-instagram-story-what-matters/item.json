@@ -1,0 +1,28 @@
+{
+ "item_id": "2027-01-03 Instagram Stories: What matters to you this year? (Sunday Check-in delen, Sofia)",
+ "kanaal": "instagram",
+ "formaat": "story",
+ "soort": "Gesprek",
+ "layout": "story-sofia",
+ "tone": "sand",
+ "photos": [
+  "sofia-livingroom-1.jpg"
+ ],
+ "sofia_vorm": 3,
+ "stem": "geen",
+ "ai_label": true,
+ "publiceren_op": "2027-01-03T12:30:00+01:00",
+ "titel": "What actually matters to you this year?",
+ "tekst": "Reply with yours. The Sunday Check-in comes with the free Values Snapshot at thecareer.store.",
+ "link": "https://thecareer.store/products/values-snapshot?utm_source=instagram&utm_medium=social&utm_campaign=whole-life-reset-2027-01&utm_content=2027-01-03-check-in-story-a",
+ "media": [
+  {
+   "media_type": "IMAGE",
+   "image_url": "https://raw.githubusercontent.com/Maaikewesthuis/posts/main/tcs/2026-W53/2027-01-03-instagram-story-what-matters/story.jpg"
+  }
+ ],
+ "pinterest_bord": null,
+ "campagne": "whole-life-reset-2027-01",
+ "facebook": "ja",
+ "status": "concept"
+}
